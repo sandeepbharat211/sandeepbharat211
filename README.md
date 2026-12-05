@@ -1,16 +1,16 @@
-\<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
+<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sandeep%20Bharat&fontSize=50&fontAlignY=35&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=55&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=200\&section=header\&text=Sandeep%20Bharat\&fontSize=50\&fontAlignY=35\&animation=fadeIn\&desc=Full%20Stack%20Developer\&descAlignY=55\&descSize=20)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sandeep%20Bharat&fontSize=50&fontAlignY=35&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=55&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=200\&section=header\&text=Sandeep%20Bharat\&fontSize=50\&fontAlignY=35\&animation=fadeIn\&desc=Full%20Stack%20Developer\&descAlignY=55\&descSize=20)" width="100%" />
 
-\<a href="[https://github.com/sandeepbharat211](https://github.com/sandeepbharat211)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Python+%7C+Django+%7C+FastAPI;Building+Web+Applications+%26+REST+APIs;Turning+Ideas+Into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Python+%7C+Django+%7C+FastAPI;Building+Web+Applications+%26+REST+APIs;Turning+Ideas+Into+Working+Projects)" alt="Typing SVG" /> \</a>
+<a href="[https://github.com/sandeepbharat211](https://github.com/sandeepbharat211)">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Python+%7C+Django+%7C+FastAPI;Building+Web+Applications+%26+REST+APIs;Turning+Ideas+Into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Python+%7C+Django+%7C+FastAPI;Building+Web+Applications+%26+REST+APIs;Turning+Ideas+Into+Working+Projects)" alt="Typing SVG" /> </a>
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/sandeepbharat211](https://github.com/sandeepbharat211)">   \<img src="[https://img.shields.io/badge/GitHub-sandeepbharat211-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-sandeepbharat211-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="mailto\:bharat.pydeveloper\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="[https://github.com/sandeepbharat211](https://github.com/sandeepbharat211)">   <img src="[https://img.shields.io/badge/GitHub-sandeepbharat211-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-sandeepbharat211-181717?style=for-the-badge\&logo=github)" /> </a> <a href="mailto\:bharat.pydeveloper\@gmail.com">   <img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> </a>
 
-\</div>
+</div>
 
 ---
 
