@@ -58,9 +58,7 @@ An educational platform concept designed to make foundational literacy and numer
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sandeepbharat211&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeepbharat211&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+<img src="./metrics.svg" width="100%" alt="GitHub Statistics" />
 
 </div>
 
