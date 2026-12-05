@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/sandeepbharat211"><img src="https://img.shields.io/badge/GitHub-sandeepbharat211-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:bharat.pydeveloper@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:sandeepbharatdev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -57,16 +57,19 @@ An educational platform concept designed to make foundational literacy and numer
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sandeepbharat211&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeepbharat211&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=sandeepbharat211&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=sandeepbharat211&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeepbharat211&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+
 </div>
 
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sandeepbharat211&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+<img src="https://ghchart.rshah.org/409ba5/sandeepbharat211" alt="GitHub Contributions Chart" width="100%" />
+
 </div>
 
 ## 🎓 Education
@@ -74,11 +77,14 @@ An educational platform concept designed to make foundational literacy and numer
 **Master of Computer Applications (MCA)**  
 Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur, India.
 
+**Bachelor of Computer Applications (BCA)**  
+Makhanlal Chaturvedi National University (MCU), Bhopal, India.
+
 ## 🤝 Connect With Me
 
 <div align="center">
   <a href="https://github.com/sandeepbharat211"><img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <a href="mailto:bharat.pydeveloper@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="mailto:sandeepbharatdev@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </div>
 
 <div align="center">
