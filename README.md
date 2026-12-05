@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Sandeep Bharat!
 
-<!--
-**sandeepbharat211/sandeepbharat211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Python Developer | Backend Developer | Web Application Developer
 
-Here are some ideas to get you started:
+I'm a postgraduate in Master of Computer Applications (MCA) with an interest in building web applications, REST APIs, and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with Python and its frameworks to develop practical applications, solve problems, and learn new technologies.
+
+### 🛠️ Tech Stack
+- **Languages:** Python, Java, C#, JavaScript
+- **Backend:** Django, Django REST Framework, Flask, FastAPI
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap
+- **Databases:** MySQL, PostgreSQL, MongoDB, SQLite
+- **Tools:** Git, GitHub, Postman
+
+### 🚀 Featured Projects
+- **Resume Builder:** A Django-based application for creating, managing, and downloading resumes.
+- **KidGenius:** An interactive gamified learning platform concept for children.
+- **Developer Portfolio:** A personal portfolio showcasing my skills, projects, and professional journey.
+
+### 📫 Connect With Me
+- 📧 Email: bharat.pydeveloper@gmail.com
+- 💼 GitHub: [@sandeepbharat211](https://github.com/sandeepbharat211)
+
+⭐ Thanks for visiting my profile!
